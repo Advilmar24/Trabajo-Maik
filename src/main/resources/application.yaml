@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: moto
+
+#Conexion de la base de datos
+  datasource:
+    url: jdbc:mysql://localhost:3306/moto
+    username: root
+    password: 1005367136md
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+    #configuracion del puerto
+server:
+  port: 8080
+  servlet:
+    context-path: /api/v1/moto #ruta para toda la app
